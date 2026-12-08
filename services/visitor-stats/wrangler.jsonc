@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "chongyang-visitor-stats",
+  "main": "worker.mjs",
+  "account_id": "9d4fb50f5b71b5b6ffcbf33ce91ab665",
+  "compatibility_date": "2026-12-08",
+  "workers_dev": true,
+  "vars": {
+    "ALLOWED_ORIGINS": "https://wangchongyang.ai,https://www.wangchongyang.ai,https://mvrjustid.github.io"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "chongyang-visitor-stats",
+      "database_id": "4baba765-9fc9-4677-b828-759f124eaad7"
+    }
+  ],
+  "triggers": { "crons": ["17 3 * * *"] }
+}

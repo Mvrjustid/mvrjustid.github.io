@@ -8,3 +8,9 @@ $(function () {$('[data-toggle="tooltip"]').tooltip()})
 
 <!-- Load Common JS -->
 <script src="{{ '/assets/js/common.js' | relative_url }}"></script>
+{% if page.permalink == '/publications/' %}
+<script defer src="{{ '/assets/js/publication-filter.js' | relative_url }}"></script>
+{% endif %}
+{% if page.layout == 'about' %}
+<script defer src="{{ '/assets/js/visitor-stats.js' | relative_url }}"></script>
+{% endif %}
