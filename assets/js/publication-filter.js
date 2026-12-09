@@ -11,6 +11,7 @@
 
   var toolbar = document.createElement('div');
   toolbar.className = 'publication-filter-bar';
+  toolbar.hidden = true;
   var status = document.createElement('span');
   status.setAttribute('role', 'status');
   status.setAttribute('aria-live', 'polite');
@@ -41,8 +42,9 @@
     publications.classList.toggle('is-filtered', Boolean(venue));
     status.textContent = venue
       ? venue + ' · ' + count + (count === 1 ? ' publication' : ' publications')
-      : 'Click a venue badge to filter across years.';
+      : '';
     reset.hidden = !venue;
+    toolbar.hidden = !venue;
   }
 
   function restore(returnFocus) {

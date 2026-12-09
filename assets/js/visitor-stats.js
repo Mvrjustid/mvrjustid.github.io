@@ -10,8 +10,8 @@
 
   var status = panel.querySelector('[data-stats-status]');
   var storageKey = 'visitor-stats-v1:' + endpoint.href;
-  var sessionLength = 30 * 60 * 1000;
-  var cacheLength = 5 * 60 * 1000;
+  var sessionLength = 24 * 60 * 60 * 1000;
+  var cacheLength = sessionLength;
   var cached = null;
   try { cached = JSON.parse(localStorage.getItem(storageKey)); } catch (_) { /* Storage is optional. */ }
 
@@ -24,7 +24,7 @@
     });
     panel.querySelector('[data-stat-row="unknown"]').hidden = !data.continents.unknown;
     var since = /^\d{4}-\d{2}-\d{2}/.test(data.since || '') ? ' · since ' + data.since.slice(0, 10) : '';
-    status.textContent = '30-minute visit sessions · approximate location' + since + (stale ? ' · cached' : '');
+    status.textContent = '24-hour visit sessions · approximate location' + since + (stale ? ' · cached' : '');
     return true;
   }
 
@@ -32,7 +32,8 @@
     var now = Date.now();
     var sameSession = cached && typeof cached.id === 'string' && now >= cached.started && now - cached.started < sessionLength;
     var rendered = cached && render(cached.data, true);
-    if (sameSession && rendered && now >= cached.fetched && now - cached.fetched < cacheLength) return;
+    // Only revisit the API after 24 hours, even if a stored session started earlier.
+    if (rendered && now >= cached.fetched && now - cached.fetched < cacheLength) return;
     var id = sameSession ? cached.id : (crypto.randomUUID ? crypto.randomUUID() : Array.from(crypto.getRandomValues(new Uint8Array(16)), function (v) { return v.toString(16).padStart(2, '0'); }).join(''));
     var started = sameSession ? cached.started : now;
     if (!rendered) status.textContent = 'Loading visitor statistics…';

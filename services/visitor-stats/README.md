@@ -27,7 +27,7 @@ npx wrangler@4 deploy
 visitor_stats_endpoint: "https://chongyang-visitor-stats.<你的子域>.workers.dev/stats"
 ```
 
-提交并部署网站后，打开 About，Network 应只看到一个 `/stats` POST，无 OPTIONS 预检。刷新页面会使用 5 分钟本地缓存，不会重复计数。workers.dev 在不同网络的可达性可能不同；如需要，可在 Worker Settings → Domains & Routes 绑定你拥有的 `stats.wangchongyang.ai`，将 endpoint 改为其 `/stats` 地址。无论使用哪个 API 域名，`ALLOWED_ORIGINS` 填的是**网站的源**。
+提交并部署网站后，打开 About，首次访问时 Network 应只看到一个 `/stats` POST，无 OPTIONS 预检。成功获取统计后，同一浏览器使用 24 小时本地缓存，期间刷新或重新打开页面都不会再次请求或计数。没有后台轮询：缓存过期后，下一次访问 About 才会请求。workers.dev 在不同网络的可达性可能不同；如需要，可在 Worker Settings → Domains & Routes 绑定你拥有的 `stats.wangchongyang.ai`，将 endpoint 改为其 `/stats` 地址。无论使用哪个 API 域名，`ALLOWED_ORIGINS` 填的是**网站的源**。
 
 如果使用其他网站域名或 Cloudflare Pages 预览域名，须把对应的完整源（如 `https://example.pages.dev`，无末尾斜杠）加入 `ALLOWED_ORIGINS`，再部署 Worker。不要使用 `*`。本地测试可临时添加 `http://localhost:4000`，测试完移除。
 
@@ -49,7 +49,8 @@ Cloudflare → My Profile → API Tokens → Create Token → Create Custom Toke
 ## 数据口径和限制
 
 - 统计从服务启用后开始，无法回填启用前的流量。
-- 一次访问指同一浏览器在固定 30 分钟窗口内访问 About。刷新不增加，30 分钟后新访问再增加；不等于独立人数，也不统计只访问其他页面的访客。
+- 一次访问指同一浏览器在滚动 24 小时窗口内访问 About。24 小时后再次访问才会新增一次，并非按自然日零点重置。不等于独立人数，也不统计只访问其他页面的访客。历史累计保留，旧版的 30 分钟记录不会重新计算。
+- 页面展示的全站累计值最多可能滞后 24 小时；其他新访客仍会各自记录一次。浏览器不允许存储、清除缓存或接口请求失败时，无法保证跨次访问复用这份缓存。
 - 浏览器保留随机会话 ID 及汇总缓存；没有跟踪 Cookie。D1 只保存随机 ID、时间及洲/地域分类，ID 每天清理、保留不超过约 48 小时，累计值长期保存。不保存 IP、精确位置或浏览历史。
 - 请求本身仍由 Cloudflare 处理；地域依据请求的 `cf.country`、`cf.continent`，IP 出口、VPN 和定位误差会影响分类。免费层配额以 Cloudflare 当前说明为准。
 - 两组列表是同一批访问的两个视角，请勿相加。洲际按洲；地域中 CN、HK/MO/TW、其他亚洲、北美、AU、其他欧洲、GB 互斥，剩余归入“其他地域”。未知洲单列。
