@@ -1,16 +1,15 @@
 {% if site.enable_tooltips %}
 <!-- Enable Tooltips -->
 <script type="text/javascript">
-$(function () {$('[data-toggle="tooltip"]').tooltip()})
+document.addEventListener('DOMContentLoaded', function () {
+  if (window.jQuery && jQuery.fn.tooltip) jQuery('[data-toggle="tooltip"]').tooltip();
+});
 </script>
 {% endif %}
 
 
 <!-- Load Common JS -->
-<script src="{{ '/assets/js/common.js' | relative_url }}"></script>
-{% if page.permalink == '/publications/' %}
-<script defer src="{{ '/assets/js/publication-filter.js' | relative_url }}"></script>
-{% endif %}
+<script defer src="{{ '/assets/js/common.js' | relative_url }}"></script>
 {% if page.layout == 'about' %}
 <script defer src="{{ '/assets/js/visitor-stats.js' | relative_url }}"></script>
 {% endif %}

@@ -18,6 +18,11 @@
       {{ content }}
     </div>
 
+    {% if page.permalink == '/publications/' %}
+    <!-- Native filtering can initialize while images and third-party scripts load. -->
+    <script async src="{{ '/assets/js/publication-filter.js' | relative_url }}"></script>
+    {% endif %}
+
     <!-- Footer -->
 
     {% include footer.html %}
