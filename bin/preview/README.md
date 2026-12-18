@@ -13,4 +13,4 @@ npm.cmd --prefix bin/preview start
 
 统计接口调用仓库中实际的 Worker 代码与 schema.sql，通过 Node SQLite 适配器保存在 `_site/local-preview/visits.sqlite`。本地没有 Cloudflare 地理信息，因此计入 Unknown/其他地域，不填示例地域数据，也不访问线上 D1。顶部有本地预览提示。服务只监听本机，网页仅能请求公开页面和 assets，不能读取配置、数据库、源码目录或 Git。
 
-预览与正式页面共用 `assets/lib/` 下的脚本、样式和字体。升级依赖时请同步修改版本目录和 `_config.yml` 中的版本与完整性校验值。论文卡片使用 `assets/img/thumbs/` 下的 WebP 缩略图，显示宽度为 240 像素，建议按原比例导出 480 像素宽的缩略图并填写实际宽高。
+如果存在先前浏览器校验缓存，预览可复用 `_site/stability-audit` 下的 Bootstrap、MDB CSS 和 jQuery；其他 CDN 资源沿用模板，需要网络。此缓存不存在时直接使用原始 CDN。

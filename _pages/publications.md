@@ -8,7 +8,7 @@ years: []
 nav: true
 ---
 
-<div class="container mt-5 publication-list">
+<div class="container mt-5">
       <div class="post">
   <header class="post-header">
     <p class="post-description"></p>
@@ -27,7 +27,7 @@ nav: true
 
 <!-----------------------------------------------------     2026 Paper 1 start    ----------------------------------------------------->
 <li><div class="row">
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/CHI_4.webp" width="480" height="309" fetchpriority="high" decoding="async" alt="Thumbnail for Encountering the Social Balloon Robot: Navigating Soft Mid-Air Embodiment and Social Norms in Public Spaces">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/CHI_4.png" style="width:180pt" alt="Thumbnail for Encountering the Social Balloon Robot: Navigating Soft Mid-Air Embodiment and Social Norms in Public Spaces">
   </a>
 
 <div id="Wang2026SocialBB" class="col-sm-8">
@@ -51,7 +51,7 @@ nav: true
     <button type="button" class="col-sm-2 abbr venue-filter" data-venue="CHI" aria-pressed="false" aria-label="Filter publications by CHI">
       <abbr class="badge">CHI-27</abbr>
     </button>
-    <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Wang2026SocialBB-abstract" aria-label="Toggle abstract: Encountering the Social Balloon Robot: Navigating Soft Mid-Air Embodiment and Social Norms in Public Spaces">Abs</button>
+    <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Wang2026SocialBB-abstract" aria-label="Toggle abstract: Encountering the Social Balloon Robot: Navigating Soft Mid-Air Embodiment and Social Norms in Public Spaces">Abs</a>
   </div>
   <div id="Wang2026SocialBB-abstract" class="abstract hidden" aria-hidden="true">
     <p>Aerial balloon robots integrate spatial mobility, quietness, and soft embodiment, presenting a novel thread of social robots beyond traditional ground platforms and rigid drones. Yet little is known about how such robots are encountered and interpreted in everyday public settings. We report an exploratory, in-the-wild study of people’s first encounters with SocialBB, a social balloon robot with a semi-Wizard-of-Oz setup across four heterogeneous public venues. Through observations, questionnaires, and interviews, we examine how people approached, interpreted, and engaged with the robot. We observed people approaching, following, and speaking to SocialBB, and how these interactions contrasted with reflections on ground robots and drones; they also described possible roles for the robot, ranging from a playful companion to a functional assistant. Meanwhile, these interactional outcomes varied with local norms and site conditions. Our findings provide empirical and design insights for integrating soft, low-threat, mid-air social robots into the flow of public life.</p>
@@ -64,7 +64,7 @@ nav: true
 <!-----------------------------------------------------     2026 Paper 2 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/IMWUT_3.webp" width="480" height="208" loading="lazy" decoding="async" alt="Thumbnail for ReTell: Supporting Children with ADHD in Literacy Learning through a Mobile, LLM-Powered Interactive Task-Based Learning System">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/IMWUT_3.png" style="width:180pt" alt="Thumbnail for ReTell: Supporting Children with ADHD in Literacy Learning through a Mobile, LLM-Powered Interactive Task-Based Learning System">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -101,7 +101,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="IMWUT/UBICOMP" aria-pressed="false" aria-label="Filter publications by IMWUT/UBICOMP">
   <abbr class="badge">IMWUT/Ubicomp-27</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Liao2026ReTell-abstract" aria-label="Toggle abstract: ReTell: Supporting Children with ADHD in Literacy Learning through a Mobile, LLM-Powered Interactive Task-Based Learning System">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Liao2026ReTell-abstract" aria-label="Toggle abstract: ReTell: Supporting Children with ADHD in Literacy Learning through a Mobile, LLM-Powered Interactive Task-Based Learning System">Abs</a>
   <a href="/assets/pdf/ReTell_IMWUT2027.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: ReTell: Supporting Children with ADHD in Literacy Learning through a Mobile, LLM-Powered Interactive Task-Based Learning System">PDF</a>
   </div>
   <div id="Liao2026ReTell-abstract" class="abstract hidden" aria-hidden="true">
@@ -116,7 +116,7 @@ nav: true
 <!-----------------------------------------------------     2026 Paper 3 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/CHI_3.webp" width="480" height="354" loading="lazy" decoding="async" alt="Thumbnail for How Do We Research Human-Robot Interaction in the Age of Large Language Models? A Systematic Review">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/CHI_3.png" style="width:180pt" alt="Thumbnail for How Do We Research Human-Robot Interaction in the Age of Large Language Models? A Systematic Review">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -149,7 +149,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="CHI" aria-pressed="false" aria-label="Filter publications by CHI">
   <abbr class="badge">CHI-26</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Wang2026LLMHRI-abstract" aria-label="Toggle abstract: How Do We Research Human-Robot Interaction in the Age of Large Language Models? A Systematic Review">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Wang2026LLMHRI-abstract" aria-label="Toggle abstract: How Do We Research Human-Robot Interaction in the Age of Large Language Models? A Systematic Review">Abs</a>
   <a href="/assets/pdf/LLMHRI_CHI26.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: How Do We Research Human-Robot Interaction in the Age of Large Language Models? A Systematic Review">PDF</a>
   </div>
   <div id="Wang2026LLMHRI-abstract" class="abstract hidden" aria-hidden="true">
@@ -171,7 +171,7 @@ nav: true
 <!-----------------------------------------------------     2025 Paper 1 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/UIST_1.webp" width="480" height="188" loading="lazy" decoding="async" alt="Thumbnail for Understanding Users&#x27; Perceptions and Expectations toward a Social Balloon Robot via an Exploratory Study">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/UIST_1.png" style="width:180pt" alt="Thumbnail for Understanding Users&#x27; Perceptions and Expectations toward a Social Balloon Robot via an Exploratory Study">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -209,7 +209,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="UIST" aria-pressed="false" aria-label="Filter publications by UIST">
   <abbr class="badge">UIST-25</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Wang2025BalloonBot-abstract" aria-label="Toggle abstract: Understanding Users&#x27; Perceptions and Expectations toward a Social Balloon Robot via an Exploratory Study">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Wang2025BalloonBot-abstract" aria-label="Toggle abstract: Understanding Users&#x27; Perceptions and Expectations toward a Social Balloon Robot via an Exploratory Study">Abs</a>
   <a href="/assets/pdf/BalloonBot-UIST25.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Understanding Users&#x27; Perceptions and Expectations toward a Social Balloon Robot via an Exploratory Study">PDF</a>
   </div>
   <div id="Wang2025BalloonBot-abstract" class="abstract hidden" aria-hidden="true">
@@ -224,7 +224,7 @@ nav: true
 <!-----------------------------------------------------     2025 Paper 2 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/CHI_2.webp" width="480" height="389" loading="lazy" decoding="async" alt="Thumbnail for Enhancing Smartphone Eye Tracking with Cursor-Based Interactive Implicit Calibration">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/CHI_2.png" style="width:180pt" alt="Thumbnail for Enhancing Smartphone Eye Tracking with Cursor-Based Interactive Implicit Calibration">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -258,7 +258,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="CHI" aria-pressed="false" aria-label="Filter publications by CHI">
   <abbr class="badge">CHI-25</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Liu2025Enhance-abstract" aria-label="Toggle abstract: Enhancing Smartphone Eye Tracking with Cursor-Based Interactive Implicit Calibration">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Liu2025Enhance-abstract" aria-label="Toggle abstract: Enhancing Smartphone Eye Tracking with Cursor-Based Interactive Implicit Calibration">Abs</a>
   <a href="/assets/pdf/EnhanceGaze_CHI25.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Enhancing Smartphone Eye Tracking with Cursor-Based Interactive Implicit Calibration">PDF</a>
   </div>
   <div id="Liu2025Enhance-abstract" class="abstract hidden" aria-hidden="true">
@@ -273,7 +273,7 @@ nav: true
 <!-----------------------------------------------------     2025 Paper 3 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/ieeebme_1.webp" width="480" height="250" loading="lazy" decoding="async" alt="Thumbnail for Identification of Non-Restorative Sleep Associated with Depression Using Ambulatory Electrocardiogram and Triaxial Acceleration">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/ieeebme_1.png" style="width:180pt" alt="Thumbnail for Identification of Non-Restorative Sleep Associated with Depression Using Ambulatory Electrocardiogram and Triaxial Acceleration">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -303,7 +303,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="IEEE T-BME" aria-pressed="false" aria-label="Filter publications by IEEE T-BME">
   <abbr class="badge">IEEE T-BME</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="liu2025DepressionSleep-abstract" aria-label="Toggle abstract: Identification of Non-Restorative Sleep Associated with Depression Using Ambulatory Electrocardiogram and Triaxial Acceleration">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="liu2025DepressionSleep-abstract" aria-label="Toggle abstract: Identification of Non-Restorative Sleep Associated with Depression Using Ambulatory Electrocardiogram and Triaxial Acceleration">Abs</a>
   <a href="/assets/pdf/DepressionSleep_IEEETBME.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Identification of Non-Restorative Sleep Associated with Depression Using Ambulatory Electrocardiogram and Triaxial Acceleration">PDF</a>
   </div>
   <div id="liu2025DepressionSleep-abstract" class="abstract hidden" aria-hidden="true">
@@ -323,7 +323,7 @@ nav: true
 <!-----------------------------------------------------     2024 Paper 1 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/CHI_1.webp" width="480" height="174" loading="lazy" decoding="async" alt="Thumbnail for PepperPose: Full-Body Pose Estimation with a Companion Robot">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/CHI_1.png" style="width:180pt" alt="Thumbnail for PepperPose: Full-Body Pose Estimation with a Companion Robot">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -358,7 +358,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="CHI" aria-pressed="false" aria-label="Filter publications by CHI">
   <abbr class="badge">CHI-24</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Wang2024PepperPose-abstract" aria-label="Toggle abstract: PepperPose: Full-Body Pose Estimation with a Companion Robot">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Wang2024PepperPose-abstract" aria-label="Toggle abstract: PepperPose: Full-Body Pose Estimation with a Companion Robot">Abs</a>
   <a href="/assets/pdf/PepperPose_CHI.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: PepperPose: Full-Body Pose Estimation with a Companion Robot">PDF</a>
   <a href="https://github.com/Mvrjustid/pepperpose" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Source code: PepperPose: Full-Body Pose Estimation with a Companion Robot">Github</a>
   </div>
@@ -374,7 +374,7 @@ nav: true
 <!-----------------------------------------------------     2024 Paper 2 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/IMWUT_2.webp" width="480" height="237" loading="lazy" decoding="async" alt="Thumbnail for 🏆UbiPhysio: Support Daily Functioning, Fitness, and Rehabilitation with Action Understanding and Feedback in Natural Language">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/IMWUT_2.png" style="width:180pt" alt="Thumbnail for 🏆UbiPhysio: Support Daily Functioning, Fitness, and Rehabilitation with Action Understanding and Feedback in Natural Language">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -411,7 +411,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="IMWUT/UBICOMP" aria-pressed="false" aria-label="Filter publications by IMWUT/UBICOMP">
   <abbr class="badge">IMWUT/Ubicomp-24</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Wang2024Ubiphysio-abstract" aria-label="Toggle abstract: 🏆UbiPhysio: Support Daily Functioning, Fitness, and Rehabilitation with Action Understanding and Feedback in Natural Language">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Wang2024Ubiphysio-abstract" aria-label="Toggle abstract: 🏆UbiPhysio: Support Daily Functioning, Fitness, and Rehabilitation with Action Understanding and Feedback in Natural Language">Abs</a>
   <a href="/assets/pdf/UbiPhysio_IMWUT.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: 🏆UbiPhysio: Support Daily Functioning, Fitness, and Rehabilitation with Action Understanding and Feedback in Natural Language">PDF</a>
   <a href="https://github.com/Mvrjustid/ubiphysio" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Source code: 🏆UbiPhysio: Support Daily Functioning, Fitness, and Rehabilitation with Action Understanding and Feedback in Natural Language">Github</a>
   </div>
@@ -432,7 +432,7 @@ nav: true
 <!-----------------------------------------------------     2023 Paper 1 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/Neuroimage_1.webp" width="480" height="352" loading="lazy" decoding="async" alt="Thumbnail for Decoding the Temporal Representation of Facial Expression in Face-selective Regions">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/Neuroimage_1.png" style="width:180pt" alt="Thumbnail for Decoding the Temporal Representation of Facial Expression in Face-selective Regions">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -465,7 +465,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="NEUROIMAGE" aria-pressed="false" aria-label="Filter publications by NEUROIMAGE">
   <abbr class="badge">Neuroimage</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Zhang2023Decoding-abstract" aria-label="Toggle abstract: Decoding the Temporal Representation of Facial Expression in Face-selective Regions">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Zhang2023Decoding-abstract" aria-label="Toggle abstract: Decoding the Temporal Representation of Facial Expression in Face-selective Regions">Abs</a>
   <a href="/assets/pdf/Decoding_the_Temporal_Representation_of_Facial_Expression_in_Face-selective_Regions.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Decoding the Temporal Representation of Facial Expression in Face-selective Regions">PDF</a>
   </div>
   <div id="Zhang2023Decoding-abstract" class="abstract hidden" aria-hidden="true">
@@ -481,7 +481,7 @@ nav: true
 <!-----------------------------------------------------     2023 Paper 2 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/TRO_1.webp" width="480" height="244" loading="lazy" decoding="async" alt="Thumbnail for Asymmetric Self-Play-Enabled Intelligent Heterogeneous Multirobot Catching System Using Deep Multiagent Reinforcement Learning">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/TRO_1.png" style="width:180pt" alt="Thumbnail for Asymmetric Self-Play-Enabled Intelligent Heterogeneous Multirobot Catching System Using Deep Multiagent Reinforcement Learning">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -514,7 +514,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="IEEE T-RO" aria-pressed="false" aria-label="Filter publications by IEEE T-RO">
   <abbr class="badge">IEEE T-RO</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Gao2023SelfPlay-abstract" aria-label="Toggle abstract: Asymmetric Self-Play-Enabled Intelligent Heterogeneous Multirobot Catching System Using Deep Multiagent Reinforcement Learning">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Gao2023SelfPlay-abstract" aria-label="Toggle abstract: Asymmetric Self-Play-Enabled Intelligent Heterogeneous Multirobot Catching System Using Deep Multiagent Reinforcement Learning">Abs</a>
   <a href="/assets/pdf/Asymmetric_Self-Play-Enabled_Intelligent_Heterogeneous_Multirobot_Catching_System_Using_Deep_Multiagent_Reinforcement_Learning.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Asymmetric Self-Play-Enabled Intelligent Heterogeneous Multirobot Catching System Using Deep Multiagent Reinforcement Learning">PDF</a>
   </div>
   <div id="Gao2023SelfPlay-abstract" class="abstract hidden" aria-hidden="true">
@@ -530,7 +530,7 @@ nav: true
 <!-----------------------------------------------------     2023 Paper 3 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/Learn2Agree.webp" width="480" height="331" loading="lazy" decoding="async" alt="Thumbnail for Learn2Agree: Fitting with Multiple Annotators without Objective Ground Truth">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/Learn2Agree.png" style="width:180pt" alt="Thumbnail for Learn2Agree: Fitting with Multiple Annotators without Objective Ground Truth">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -563,7 +563,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="ICLR WORKSHOP" aria-pressed="false" aria-label="Filter publications by ICLR WORKSHOP">
   <abbr class="badge">ICLR workshop-23</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="wang2021Agree-abstract" aria-label="Toggle abstract: Learn2Agree: Fitting with Multiple Annotators without Objective Ground Truth">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="wang2021Agree-abstract" aria-label="Toggle abstract: Learn2Agree: Fitting with Multiple Annotators without Objective Ground Truth">Abs</a>
   <a href="/assets/pdf/Learn2Agree_Fitting_with_Multiple_Annotators_without_Objective_Ground_Truth.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Learn2Agree: Fitting with Multiple Annotators without Objective Ground Truth">PDF</a>
   </div>
   <div id="wang2021Agree-abstract" class="abstract hidden" aria-hidden="true">
@@ -579,7 +579,7 @@ nav: true
 <!-----------------------------------------------------     2023 Paper 4 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/AAAI_1.webp" width="480" height="261" loading="lazy" decoding="async" alt="Thumbnail for Efficient End-to-End Video Question Answering with Pyramidal Multimodal Transformer">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/AAAI_1.png" style="width:180pt" alt="Thumbnail for Efficient End-to-End Video Question Answering with Pyramidal Multimodal Transformer">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -609,7 +609,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="AAAI" aria-pressed="false" aria-label="Filter publications by AAAI">
   <abbr class="badge">AAAI-23</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="cen2022ACII-abstract" aria-label="Toggle abstract: Efficient End-to-End Video Question Answering with Pyramidal Multimodal Transformer">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="cen2022ACII-abstract" aria-label="Toggle abstract: Efficient End-to-End Video Question Answering with Pyramidal Multimodal Transformer">Abs</a>
   <a href="/assets/pdf/Efficient_End_to_End_Video_Question_Answering_with_Pyramidal_Multimodal_Transformer___AAAI23.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Efficient End-to-End Video Question Answering with Pyramidal Multimodal Transformer">PDF</a>
   <a href="https://github.com/Trunpm/PMT-AAAI23" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Source code: Efficient End-to-End Video Question Answering with Pyramidal Multimodal Transformer">Github</a>
   </div>
@@ -628,7 +628,7 @@ nav: true
 <!-----------------------------------------------------     2022 Paper 1 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/ACII_3.webp" width="429" height="232" loading="lazy" decoding="async" alt="Thumbnail for Exploring Multimodal Fusion for Continuous Protective Behavior Detection">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/ACII_3.png" style="width:180pt" alt="Thumbnail for Exploring Multimodal Fusion for Continuous Protective Behavior Detection">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -659,7 +659,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="ACII" aria-pressed="false" aria-label="Filter publications by ACII">
   <abbr class="badge">ACII-22</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Cen2022MultimodalFusion-abstract" aria-label="Toggle abstract: Exploring Multimodal Fusion for Continuous Protective Behavior Detection">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Cen2022MultimodalFusion-abstract" aria-label="Toggle abstract: Exploring Multimodal Fusion for Continuous Protective Behavior Detection">Abs</a>
   <a href="/assets/pdf/Exploring_Multimodal_Fusion_for_Protective_Behavior_Detection_in_Continuous_Data_ACII2022.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Exploring Multimodal Fusion for Continuous Protective Behavior Detection">PDF</a>
   <a href="https://github.com/Mvrjustid/Multimodal-Fusion-HAR-PBD" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Source code: Exploring Multimodal Fusion for Continuous Protective Behavior Detection">Github</a>
   </div>
@@ -675,7 +675,7 @@ nav: true
 <!-----------------------------------------------------     2022 Paper 2 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/IJCAI.webp" width="418" height="208" loading="lazy" decoding="async" alt="Thumbnail for Multilevel Hierarchical Network with Multiscale Sampling for Video Question Answering">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/IJCAI.png" style="width:180pt" alt="Thumbnail for Multilevel Hierarchical Network with Multiscale Sampling for Video Question Answering">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -706,7 +706,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="IJCAI" aria-pressed="false" aria-label="Filter publications by IJCAI">
   <abbr class="badge">IJCAI-22</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="peng2022MHN-abstract" aria-label="Toggle abstract: Multilevel Hierarchical Network with Multiscale Sampling for Video Question Answering">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="peng2022MHN-abstract" aria-label="Toggle abstract: Multilevel Hierarchical Network with Multiscale Sampling for Video Question Answering">Abs</a>
   <a href="/assets/pdf/Multi_Level_Hierarchical_Network_with_Multi_Scale_Sampling_for_Video_Question_Answering___IJCAI22.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Multilevel Hierarchical Network with Multiscale Sampling for Video Question Answering">PDF</a>
   <a href="https://github.com/Mvrjustid/MHN-IJCAI22" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Source code: Multilevel Hierarchical Network with Multiscale Sampling for Video Question Answering">Github</a>
   </div>
@@ -727,7 +727,7 @@ nav: true
 
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-responsive z-depth-1 rounded" src="/assets/img/thumbs/IMWUT_1.webp" width="480" height="239" loading="lazy" decoding="async" alt="Thumbnail for Leveraging Activity Recognition to Enable Protective Behavior Detection in Continuous Data">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/IMWUT_1.png" style="width:180pt" alt="Thumbnail for Leveraging Activity Recognition to Enable Protective Behavior Detection in Continuous Data">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -759,7 +759,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="IMWUT/UBICOMP" aria-pressed="false" aria-label="Filter publications by IMWUT/UBICOMP">
   <abbr class="badge">IMWUT/Ubicomp-21</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="wang2020leveraging-abstract" aria-label="Toggle abstract: Leveraging Activity Recognition to Enable Protective Behavior Detection in Continuous Data">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="wang2020leveraging-abstract" aria-label="Toggle abstract: Leveraging Activity Recognition to Enable Protective Behavior Detection in Continuous Data">Abs</a>
   <a href="/assets/pdf/Leveraging_Activity_Recognition_to_Enable_Protective_Behavior_Detection_in_Continuous_Data_IMWUT.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Leveraging Activity Recognition to Enable Protective Behavior Detection in Continuous Data">PDF</a>
   <a href="https://github.com/Mvrjustid/IMWUT-Hierarchical-HAR-PBD" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Source code: Leveraging Activity Recognition to Enable Protective Behavior Detection in Continuous Data">Github</a>
   </div>
@@ -776,7 +776,7 @@ nav: true
 
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a href="https://dl.acm.org/doi/abs/10.1145/3449068"><img class="img-fluid z-depth-1 rounded" src="/assets/img/thumbs/ACMHEALTH_3.webp" width="480" height="201" loading="lazy" decoding="async" alt="Thumbnail for Chronic-Pain Protective Behavior Detection with Deep Learning">
+  <a href="https://dl.acm.org/doi/abs/10.1145/3449068"><img class="img-fluid z-depth-1 rounded" src="/assets/img/ACMHEALTH_3.png" style="width:180pt" alt="Thumbnail for Chronic-Pain Protective Behavior Detection with Deep Learning">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -808,7 +808,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="ACM HEALTH" aria-pressed="false" aria-label="Filter publications by ACM HEALTH">
   <abbr class="badge">ACM HEALTH</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Wang2021ProtectiveBehavior-abstract" aria-label="Toggle abstract: Chronic-Pain Protective Behavior Detection with Deep Learning">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Wang2021ProtectiveBehavior-abstract" aria-label="Toggle abstract: Chronic-Pain Protective Behavior Detection with Deep Learning">Abs</a>
   <a href="/assets/pdf/Chronic_Pain_Protective_Behavior_Detection_with_Deep_Learning___ACM_HEALTH.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Chronic-Pain Protective Behavior Detection with Deep Learning">PDF</a>
   </div>
   <div id="Wang2021ProtectiveBehavior-abstract" class="abstract hidden" aria-hidden="true">
@@ -832,7 +832,7 @@ nav: true
 <!-----------------------------------------------------     2020 Paper 1 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-fluid z-depth-1 rounded" src="/assets/img/thumbs/IEEEMM_1.webp" width="480" height="224" loading="lazy" decoding="async" alt="Thumbnail for Recognizing Micro-Expression in Video Clip with Adaptive Key-Frame Mining">
+  <a><img class="img-fluid z-depth-1 rounded" src="/assets/img/IEEEMM_1.png" style="width:180pt" alt="Thumbnail for Recognizing Micro-Expression in Video Clip with Adaptive Key-Frame Mining">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -865,7 +865,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="ARXIV" aria-pressed="false" aria-label="Filter publications by ARXIV">
   <abbr class="badge">Arxiv</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Peng2020AKMNet-abstract" aria-label="Toggle abstract: Recognizing Micro-Expression in Video Clip with Adaptive Key-Frame Mining">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Peng2020AKMNet-abstract" aria-label="Toggle abstract: Recognizing Micro-Expression in Video Clip with Adaptive Key-Frame Mining">Abs</a>
   <a href="/assets/pdf/2009.09179.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Recognizing Micro-Expression in Video Clip with Adaptive Key-Frame Mining">PDF</a>
   <a href="https://github.com/Mvrjustid/AKMNet-Micro-Expression" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Source code: Recognizing Micro-Expression in Video Clip with Adaptive Key-Frame Mining">Github</a>
   </div>
@@ -882,7 +882,7 @@ nav: true
 
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-fluid z-depth-1 rounded" src="/assets/img/thumbs/Neurocom_1.webp" width="480" height="382" loading="lazy" decoding="async" alt="Thumbnail for Micro-Attention for Micro-Expression Recognition">
+  <a><img class="img-fluid z-depth-1 rounded" src="/assets/img/Neurocom_1.png" style="width:180pt" alt="Thumbnail for Micro-Attention for Micro-Expression Recognition">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -912,7 +912,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="NEUROCOMPUTING" aria-pressed="false" aria-label="Filter publications by NEUROCOMPUTING">
   <abbr class="badge">Neurocomputing</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Wang2020MicroAttention-abstract" aria-label="Toggle abstract: Micro-Attention for Micro-Expression Recognition">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Wang2020MicroAttention-abstract" aria-label="Toggle abstract: Micro-Attention for Micro-Expression Recognition">Abs</a>
   <a href="/assets/pdf/1-s2.0-S0925231220309711-main.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Micro-Attention for Micro-Expression Recognition">PDF</a>
   <a href="https://github.com/Mvrjustid/Micro-Attention-for-Micro-Expression" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Source code: Micro-Attention for Micro-Expression Recognition">Github</a>
   </div>
@@ -937,7 +937,7 @@ nav: true
 <!-----------------------------------------------------     2019 Paper 1 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a href="https://dl.acm.org/doi/abs/10.1145/3341163.3347728"><img class="img-fluid z-depth-1 rounded" src="/assets/img/thumbs/ISWC_1.webp" width="475" height="347" loading="lazy" decoding="async" alt="Thumbnail for Recurrent Network based Automatic Detection of Chronic Pain Protective Behavior using Mocap and sEMG Data">
+  <a href="https://dl.acm.org/doi/abs/10.1145/3341163.3347728"><img class="img-fluid z-depth-1 rounded" src="/assets/img/ISWC_1.png" style="width:180pt" alt="Thumbnail for Recurrent Network based Automatic Detection of Chronic Pain Protective Behavior using Mocap and sEMG Data">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -969,7 +969,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="ISWC/UBICOMP" aria-pressed="false" aria-label="Filter publications by ISWC/UBICOMP">
   <abbr class="badge">ISWC/Ubicomp-19</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Wang2019ProtectiveBehavior-abstract" aria-label="Toggle abstract: Recurrent Network based Automatic Detection of Chronic Pain Protective Behavior using Mocap and sEMG Data">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Wang2019ProtectiveBehavior-abstract" aria-label="Toggle abstract: Recurrent Network based Automatic Detection of Chronic Pain Protective Behavior using Mocap and sEMG Data">Abs</a>
   <a href="/assets/pdf/3341163.3347728.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Recurrent Network based Automatic Detection of Chronic Pain Protective Behavior using Mocap and sEMG Data">PDF</a>
   </div>
   <div id="Wang2019ProtectiveBehavior-abstract" class="abstract hidden" aria-hidden="true">
@@ -985,7 +985,7 @@ nav: true
 
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-fluid z-depth-1 rounded" src="/assets/img/thumbs/ACII_1.webp" width="480" height="251" loading="lazy" decoding="async" alt="Thumbnail for Learning Temporal and Bodily Attention in Protective Movement Behavior Detection">
+  <a><img class="img-fluid z-depth-1 rounded" src="/assets/img/ACII_1.png" style="width:180pt" alt="Thumbnail for Learning Temporal and Bodily Attention in Protective Movement Behavior Detection">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -1017,7 +1017,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="ACII" aria-pressed="false" aria-label="Filter publications by ACII">
   <abbr class="badge">ACII-19</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Wang2019BANet-abstract" aria-label="Toggle abstract: Learning Temporal and Bodily Attention in Protective Movement Behavior Detection">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Wang2019BANet-abstract" aria-label="Toggle abstract: Learning Temporal and Bodily Attention in Protective Movement Behavior Detection">Abs</a>
   <a href="/assets/pdf/08925084.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Learning Temporal and Bodily Attention in Protective Movement Behavior Detection">PDF</a>
   <a href="https://github.com/Mvrjustid/BodyAttentionNetwork" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Source code: Learning Temporal and Bodily Attention in Protective Movement Behavior Detection">Github</a>
   </div>
@@ -1034,7 +1034,7 @@ nav: true
 
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a><img class="img-fluid z-depth-1 rounded" src="/assets/img/thumbs/ACII_2.webp" width="480" height="331" loading="lazy" decoding="async" alt="Thumbnail for A Novel Apex-Time Network for Cross-Dataset Micro-Expression Recognition">
+  <a><img class="img-fluid z-depth-1 rounded" src="/assets/img/ACII_2.png" style="width:180pt" alt="Thumbnail for A Novel Apex-Time Network for Cross-Dataset Micro-Expression Recognition">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -1066,7 +1066,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="ACII" aria-pressed="false" aria-label="Filter publications by ACII">
   <abbr class="badge">ACII-19</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Peng2019ApexTime-abstract" aria-label="Toggle abstract: A Novel Apex-Time Network for Cross-Dataset Micro-Expression Recognition">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Peng2019ApexTime-abstract" aria-label="Toggle abstract: A Novel Apex-Time Network for Cross-Dataset Micro-Expression Recognition">Abs</a>
   <a href="/assets/pdf/08925525.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: A Novel Apex-Time Network for Cross-Dataset Micro-Expression Recognition">PDF</a>
   <a href="https://github.com/Mvrjustid/ACII19-Apex-Time-Network" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Source code: A Novel Apex-Time Network for Cross-Dataset Micro-Expression Recognition">Github</a>
   </div>
@@ -1091,7 +1091,7 @@ nav: true
 <!-----------------------------------------------------     2018 Paper 1 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a href="https://ieeexplore.ieee.org/abstract/document/8373920"><img class="img-fluid z-depth-1 rounded" src="/assets/img/thumbs/FG_1.webp" width="480" height="282" loading="lazy" decoding="async" alt="Thumbnail for Attention based Residual Network for Micro-Gesture Recognition">
+  <a href="https://ieeexplore.ieee.org/abstract/document/8373920"><img class="img-fluid z-depth-1 rounded" src="/assets/img/FG_1.png" style="width:180pt" alt="Thumbnail for Attention based Residual Network for Micro-Gesture Recognition">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -1120,7 +1120,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="FG" aria-pressed="false" aria-label="Filter publications by FG">
   <abbr class="badge">FG-18</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Peng2018MicroGesture-abstract" aria-label="Toggle abstract: Attention based Residual Network for Micro-Gesture Recognition">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Peng2018MicroGesture-abstract" aria-label="Toggle abstract: Attention based Residual Network for Micro-Gesture Recognition">Abs</a>
   <a href="/assets/pdf/08373920.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Attention based Residual Network for Micro-Gesture Recognition">PDF</a>
   </div>
   <div id="Peng2018MicroGesture-abstract" class="abstract hidden" aria-hidden="true">
@@ -1144,7 +1144,7 @@ nav: true
 <!-----------------------------------------------------     2017 Paper 1 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a href="https://www.frontiersin.org/articles/10.3389/fpsyg.2017.01745/full"><img class="img-fluid z-depth-1 rounded" src="/assets/img/thumbs/Frontiers_1.webp" width="461" height="237" loading="lazy" decoding="async" alt="Thumbnail for Dual Temporal Scale Convolutional Neural Network for Micro-Expression Recognition">
+  <a href="https://www.frontiersin.org/articles/10.3389/fpsyg.2017.01745/full"><img class="img-fluid z-depth-1 rounded" src="/assets/img/Frontiers_1.png" style="width:180pt" alt="Thumbnail for Dual Temporal Scale Convolutional Neural Network for Micro-Expression Recognition">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -1175,7 +1175,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="FRONTIERS" aria-pressed="false" aria-label="Filter publications by FRONTIERS">
   <abbr class="badge">Frontiers</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Peng2017DTSCNN-abstract" aria-label="Toggle abstract: Dual Temporal Scale Convolutional Neural Network for Micro-Expression Recognition">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Peng2017DTSCNN-abstract" aria-label="Toggle abstract: Dual Temporal Scale Convolutional Neural Network for Micro-Expression Recognition">Abs</a>
   <a href="/assets/pdf/fpsyg-08-01745.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: Dual Temporal Scale Convolutional Neural Network for Micro-Expression Recognition">PDF</a>
   </div>
   <div id="Peng2017DTSCNN-abstract" class="abstract hidden" aria-hidden="true">
@@ -1191,7 +1191,7 @@ nav: true
 
 <li><div class="row">
   <!-- ----Picture with link---- -->
-  <a href="https://www.mdpi.com/2078-2489/7/4/61"><img class="img-fluid z-depth-1 rounded" src="/assets/img/thumbs/Information_1.webp" width="480" height="167" loading="lazy" decoding="async" alt="Thumbnail for NIRFacenet: A Convolutional Neural Network for Near-Infrared Face Identification">
+  <a href="https://www.mdpi.com/2078-2489/7/4/61"><img class="img-fluid z-depth-1 rounded" src="/assets/img/Information_1.png" style="width:180pt" alt="Thumbnail for NIRFacenet: A Convolutional Neural Network for Near-Infrared Face Identification">
   </a>
 
 <!-- ----      Title      ---- -->
@@ -1221,7 +1221,7 @@ nav: true
   <button type="button" class="col-sm-2 abbr venue-filter" data-venue="MDPI" aria-pressed="false" aria-label="Filter publications by MDPI">
   <abbr class="badge">MDPI</abbr>
   </button>
-  <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="Peng2017NIRFaceNet-abstract" aria-label="Toggle abstract: NIRFacenet: A Convolutional Neural Network for Near-Infrared Face Identification">Abs</button>
+  <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Peng2017NIRFaceNet-abstract" aria-label="Toggle abstract: NIRFacenet: A Convolutional Neural Network for Near-Infrared Face Identification">Abs</a>
   <a href="/assets/pdf/information-07-00061.pdf" class="btn btn-sm z-depth-0 waves-effect waves-light" target="_blank" rel="noopener" aria-label="Read PDF: NIRFacenet: A Convolutional Neural Network for Near-Infrared Face Identification">PDF</a>
   </div>
   <div id="Peng2017NIRFaceNet-abstract" class="abstract hidden" aria-hidden="true">
