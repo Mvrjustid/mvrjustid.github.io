@@ -36,7 +36,6 @@
     if (rendered && now >= cached.fetched && now - cached.fetched < cacheLength) return;
     var id = sameSession ? cached.id : (crypto.randomUUID ? crypto.randomUUID() : Array.from(crypto.getRandomValues(new Uint8Array(16)), function (v) { return v.toString(16).padStart(2, '0'); }).join(''));
     var started = sameSession ? cached.started : now;
-    if (!rendered) status.textContent = 'Loading visitor statistics…';
     var controller = new AbortController();
     var timeout = setTimeout(function () { controller.abort(); }, 5000);
     try {

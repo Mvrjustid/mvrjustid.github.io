@@ -27,6 +27,42 @@ nav: true
 
 <!-----------------------------------------------------     2026 Paper 1 start    ----------------------------------------------------->
 <li><div class="row">
+  <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/CHI_4.png" style="width:180pt" alt="Thumbnail for Encountering the Social Balloon Robot: Navigating Soft Mid-Air Embodiment and Social Norms in Public Spaces">
+  </a>
+
+<div id="Wang2026SocialBB" class="col-sm-8">
+  <div class="title">Encountering the Social Balloon Robot: Navigating Soft Mid-Air Embodiment and Social Norms in Public Spaces</div>
+
+  <div class="author">
+    <em>Wang, Chongyang</em>,
+    <a>Yu, Yao</a>,
+    <a>Wu, Hao</a>,
+    <a>Chen, Xiangji</a>,
+    <a>Xia, Tianyi</a>,
+    <a href="https://cma.hkust-gz.edu.cn/people/chen-liang/" target="_blank" rel="noopener">Liang, Chen</a>,
+    and <a href="https://gaoyuankidult.github.io/about/" target="_blank" rel="noopener">Gao, Yuan</a>
+  </div>
+
+  <div class="periodical">
+    <em>Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI)</em>
+  </div>
+
+  <div class="links">
+    <button type="button" class="col-sm-2 abbr venue-filter" data-venue="CHI" aria-pressed="false" aria-label="Filter publications by CHI">
+      <abbr class="badge">CHI-27</abbr>
+    </button>
+    <a class="abstract btn btn-sm z-depth-0" role="button" tabindex="0" aria-expanded="false" aria-controls="Wang2026SocialBB-abstract" aria-label="Toggle abstract: Encountering the Social Balloon Robot: Navigating Soft Mid-Air Embodiment and Social Norms in Public Spaces">Abs</a>
+  </div>
+  <div id="Wang2026SocialBB-abstract" class="abstract hidden" aria-hidden="true">
+    <p>Aerial balloon robots integrate spatial mobility, quietness, and soft embodiment, presenting a novel thread of social robots beyond traditional ground platforms and rigid drones. Yet little is known about how such robots are encountered and interpreted in everyday public settings. We report an exploratory, in-the-wild study of people’s first encounters with SocialBB, a social balloon robot with a semi-Wizard-of-Oz setup across four heterogeneous public venues. Through observations, questionnaires, and interviews, we examine how people approached, interpreted, and engaged with the robot. We observed people approaching, following, and speaking to SocialBB, and how these interactions contrasted with reflections on ground robots and drones; they also described possible roles for the robot, ranging from a playful companion to a functional assistant. Meanwhile, these interactional outcomes varied with local norms and site conditions. Our findings provide empirical and design insights for integrating soft, low-threat, mid-air social robots into the flow of public life.</p>
+  </div>
+</div>
+</div>
+</li>
+<!-----------------------------------------------------      2026 Paper 1 end     ----------------------------------------------------->
+
+<!-----------------------------------------------------     2026 Paper 2 start    ----------------------------------------------------->
+<li><div class="row">
   <!-- ----Picture with link---- -->
   <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/IMWUT_3.png" style="width:180pt" alt="Thumbnail for ReTell: Supporting Children with ADHD in Literacy Learning through a Mobile, LLM-Powered Interactive Task-Based Learning System">
   </a>
@@ -75,9 +111,9 @@ nav: true
 </div>
 </div>
 </li>
-<!-----------------------------------------------------      2026 Paper 1 end     ----------------------------------------------------->
+<!-----------------------------------------------------      2026 Paper 2 end     ----------------------------------------------------->
 
-<!-----------------------------------------------------     2026 Paper 2 start    ----------------------------------------------------->
+<!-----------------------------------------------------     2026 Paper 3 start    ----------------------------------------------------->
 <li><div class="row">
   <!-- ----Picture with link---- -->
   <a><img class="img-responsive z-depth-1 rounded" loading="lazy" src="/assets/img/CHI_3.png" style="width:180pt" alt="Thumbnail for How Do We Research Human-Robot Interaction in the Age of Large Language Models? A Systematic Review">
@@ -123,7 +159,7 @@ nav: true
 </div>
 </div>
 </li>
-<!-----------------------------------------------------      2026 Paper 2 end     ----------------------------------------------------->
+<!-----------------------------------------------------      2026 Paper 3 end     ----------------------------------------------------->
 
 
 
