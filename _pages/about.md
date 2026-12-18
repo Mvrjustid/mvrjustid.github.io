@@ -27,7 +27,7 @@ His research focus on technical HCI, ubiquitous computing, and smart healthcare.
 
 <!-- 本人预计将在[四川大学华西医院](https://www.wchscu.cn/bnhx.html#page1){:target="_blank" rel="noopener"}招收医工结合方向的硕士研究生，敬请关注。 -->
 
-<img src="/assets/img/WCHSCU.png" width="70" height="30" alt="West China Hospital, Sichuan University">  ←  <img src="/assets/img/tsinghua.png" width="30" height="30" alt="Tsinghua University">  ←  <img src="/assets/img/UCL2.png" width="24" height="30" alt="University College London">  ←  <img src="/assets/img/SWU.png" width="30" height="30" alt="Southwest University">
+<img src="/assets/img/thumbs/WCHSCU.webp" width="70" height="30" alt="West China Hospital, Sichuan University">  ←  <img src="/assets/img/thumbs/tsinghua.webp" width="30" height="30" alt="Tsinghua University">  ←  <img src="/assets/img/thumbs/UCL2.webp" width="24" height="30" alt="University College London">  ←  <img src="/assets/img/thumbs/SWU.webp" width="30" height="30" alt="Southwest University">
 
 <!-- He was awarded two prestigious scholarships from UCL to carry out his PhD studies on the topic of developing new body sensing technology to support chronic pain physical rehabilitation. -->
 

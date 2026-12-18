@@ -81,7 +81,7 @@
 
     <div class="links">
     {% if entry.abstract %}
-      <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
+      <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="{{entry.key}}-abstract" aria-label="Toggle abstract: {{ entry.title | escape }}">Abs</button>
     {% endif %}
     {% if entry.arxiv %}
       <a href="http://arxiv.org/abs/{{ entry.arxiv }}" class="btn btn-sm z-depth-0" role="button" target="_blank">arXiv</a>
@@ -130,7 +130,7 @@
 
     <!-- Hidden abstract block -->
     {% if entry.abstract %}
-    <div class="abstract hidden">
+    <div id="{{entry.key}}-abstract" class="abstract hidden" aria-hidden="true">
       <p>{{ entry.abstract }}</p>
     </div>
     {% endif %}

@@ -1,0 +1,3 @@
+# Preserve the exact bytes checked by Subresource Integrity, including on Windows.
+assets/lib/**/*.min.js -text
+assets/lib/**/*.min.css -text

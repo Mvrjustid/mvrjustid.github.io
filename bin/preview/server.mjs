@@ -96,16 +96,6 @@ async function renderPage(page, site) {
   }
   const banner = '<div style="padding:7px 16px;text-align:center;font:13px system-ui;background:#edf5ff;color:#24506d">Local preview · 访客统计仅保存在本机，地域显示为未知 · 刷新查看代码修改</div>';
   content = content.replace(/(<body\b[^>]*>)/i, '$1' + banner);
-  // Use locally cached framework files when available; never edit production templates.
-  for (const [pattern, file] of [
-    [/https:\/\/cdn\.jsdelivr\.net\/npm\/bootstrap@[^"\s]+\/dist\/css\/bootstrap\.min\.css/g, 'bootstrap.css'],
-    [/https:\/\/cdnjs\.cloudflare\.com\/ajax\/libs\/mdbootstrap\/[^"\s]+\/css\/mdb\.min\.css/g, 'mdb.css'],
-    [/https:\/\/cdnjs\.cloudflare\.com\/ajax\/libs\/jquery\/[^"\s]+\/jquery\.min\.js/g, 'jquery.js']
-  ]) {
-    if (fs.existsSync(path.join(root, '_site/stability-audit', file))) {
-      content = content.replace(pattern, '/__preview/vendor/' + file);
-    }
-  }
   return content;
 }
 
@@ -142,12 +132,6 @@ const server = http.createServer(async (request, response) => {
       const filename = path.resolve(root, '.' + pathname);
       if (!filename.startsWith(path.join(root, 'assets') + path.sep)) { response.writeHead(403).end(); return; }
       serveFile(response, filename);
-      return;
-    }
-    if (pathname.startsWith('/__preview/vendor/')) {
-      const name = pathname.slice('/__preview/vendor/'.length);
-      if (!['bootstrap.css', 'mdb.css', 'jquery.js'].includes(name)) { response.writeHead(404).end(); return; }
-      serveFile(response, path.join(root, '_site/stability-audit', name));
       return;
     }
     const site = configuration();
